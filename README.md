@@ -76,7 +76,7 @@ MCDReforged 玩家活跃度插件：记录每位玩家最近一次下线时间�
 
 ## 从 PlayerLastPlay 升级
 
-本插件由 PlayerLastPlay 1.3.x 改名而来。首次加载时会自动把旧目录 `config/player_last_play/` 下的 `config.json` 与 `data.json` 复制到 `config/player_last_rec/`，游玩记录不丢；旧数据只精确到日期，玩家下次下线后自动升级为精确到分钟。
+本插件由 PlayerLastPlay 1.3.x 重铸。首次加载时会自动把旧目录 `config/player_last_play/` 下的 `config.json` 与 `data.json` 复制到 `config/player_last_rec/`，游玩记录不丢；旧数据只精确到日期，玩家下次下线后自动升级为精确到分钟。
 
 ## License
 
