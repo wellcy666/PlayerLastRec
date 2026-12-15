@@ -80,4 +80,4 @@ MCDReforged 玩家活跃度插件：记录每位玩家最近一次下线时间�
 
 ## License
 
-MIT
+GPL-3.0。本插件基于 [PlayerLastPlay](https://github.com/Aimerny/MCDRPlugins/tree/main/src/player_last_play)（GPL-3.0）修改，沿用同一许可证。
